@@ -13,3 +13,10 @@ pow(x, 20)
 
 ![image](https://github.com/AmirRezaei/Shader/assets/217192/2a6ea361-8ee1-4953-ae48-c5aa48e3830b)
 pow(x, 21)
+
+![image](https://github.com/AmirRezaei/Shader/assets/217192/098b61c3-d7c1-4e6d-b0b7-f2820a8cf96f)
+2*abs(0.5*x-floor(0.5*x+0.5))
+
+![image](https://github.com/AmirRezaei/Shader/assets/217192/ab22407f-a1ec-4ca1-b113-4d1f94b78a21)
+floor(abs(x))
+
